@@ -1,5 +1,7 @@
 # Meu primeiro Projeto Calculadora utilizando Python!
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Este é um projeto de uma calculadora simples desenvolvida em Python. A calculadora é capaz de realizar operações básicas de adição, subtração, multiplicação e divisão.
 
 ## Funcionalidades:
@@ -37,4 +39,4 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir problemas (issue
 
 ## Licença
 
-Este projeto é distribuído sob a licença [MIT](LICENSE). Sinta-se à vontade para usar, modificar e distribuir conforme os termos da licença.
+Este projeto é distribuído sob a licença [MITNC-1.0](LICENSE). Sinta-se à vontade para usar, modificar e distribuir conforme os termos da licença.
